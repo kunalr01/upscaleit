@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/upscale.ts","./src/components/imageuploader.tsx","./src/components/processingstatus.tsx","./src/components/resultviewer.tsx","./src/components/scaleselector.tsx","./src/hooks/useupscale.ts"],"version":"5.9.3"}
